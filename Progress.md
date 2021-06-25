@@ -8,6 +8,8 @@
 
 **[21-June-2020]:** I had a meeting with my mentors to show my current progress regarding the functionalities of home page, canvas page along with the login functionality discussion.
 
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/home.png)
+
 **[17-June-2020]:** The next step is about implementing the home page and canvas page that users will have once they login. The home page consists of the list of dashboards created by the users and the canvas page is about designing the dashboard. I included the list with the help of material designs and added a button to create the dashboard.
 
 **[14-June-2020]:** I started exploring the keycloak documentation as it is one of the initial steps to integrate the login functionality in the project. For implementing this, I was given few parameters by my mentors and then started exploring the documentation in a detailed manner.
