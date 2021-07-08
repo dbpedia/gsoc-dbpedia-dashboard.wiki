@@ -6,6 +6,8 @@
 
 # Project Progress
 
+**[06-July-2021]:** I had a meeting with my mentors to discuss about the authentication issues of user login. The issue was related to dependency version of _**keycloak-js**_.
+
 **[02-July-2021]:** By this time, I have added the **"persistent layer"** for one user to create the dashboards and save them in order to get the same ones after re-login. The next step is to add few functionalities for deleting the dashboards as well, along with the blocks that are inside of it. This requires implementation of few REST APIs in the backend.
 
 **[29-June-2021]:** I had a meeting with my mentors to show my current progress regarding the user data and connection with MongoDB database. The discussion in the meeting was based on deciding the data model that will be used for storing the data of user such as user's information, dashboards created by users, blocks that are present in the dashboards, etc. Additionally, the discussion included the deployment of MongoDB database in the form of Docker container.
