@@ -6,6 +6,12 @@
 
 # Project Progress
 
+**[12-July-2021]:** I completed the functionality to saving the blocks of the dashboard and savings multiple dashboard instances for a single user.
+
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/block.png)
+
+**[08-July-2021]:** I implemented the functionality for a user to visualize the data by executing the query. For this, plotly.js library has been used in the frontend and SPARQLWrapper in the backend to execute the SPARQL queries on the user specified endpoint.
+
 **[06-July-2021]:** I had a meeting with my mentors to discuss about the authentication issues of user login. The issue was related to dependency version of _**keycloak-js**_.
 
 **[02-July-2021]:** By this time, I have added the **"persistent layer"** for one user to create the dashboards and save them in order to get the same ones after re-login. The next step is to add few functionalities for deleting the dashboards as well, along with the blocks that are inside of it. This requires implementation of few REST APIs in the backend.
