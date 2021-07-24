@@ -6,6 +6,12 @@
 
 # Project Progress
 
+**[20-July-2021]:** I had a meeting with my mentors to show my current progress regarding visualization retrievals. After the meeting, there were several points for improvements like layout of the block (editor), displaying error messages, caching, and also including the SPARQL query editor _**YASQE**_
+
+**[15-July-2021]:** The next step after saving the blocks was to retrieve them from the database and load them on the dashboard. This includes loading the dashboard when the new block is added to reflect the new change immediately without manually refreshing the page. Below images show the dashboard load and the blocks that are saved along with the visualization type.
+
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/dashboard.png)
+
 **[12-July-2021]:** I completed the functionality to saving the blocks of the dashboard and savings multiple dashboard instances for a single user.
 
 ![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/block.png)
