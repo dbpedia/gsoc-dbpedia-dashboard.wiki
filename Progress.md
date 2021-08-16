@@ -10,7 +10,7 @@
 
 ![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/docker.png)
 
-**[05-August-2021]:** I am still working on the OIDC for flask and since the flask backend is only responsible for CRUD operation, and given the support of OIDC authentication in node.js, I am looking at the alternatives including node.js backend.
+**[05-August-2021]:** I am still working on the OIDC for flask and since the flask backend is only responsible for CRUD operations, and given the support of OIDC authentication in node.js, I am looking at the alternatives including node.js backend.
 
 **[03-August-2021]:** Next step is about integrating the OIDC authentication.
 
