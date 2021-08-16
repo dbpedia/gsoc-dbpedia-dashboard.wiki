@@ -6,6 +6,24 @@
 
 # Project Progress
 
+**[10-August-2021]:** These days, I am working on deploying the application in the form of docker containers. Hence, I have created respective Dockerfile(s) and with the help of docker-compose, I am spinning up the docker containers for backend and frontend operations. Below image shows these containers running in parallel.
+
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/docker.png)
+
+**[05-August-2021]:** I am still working on the OIDC for flask and since the flask backend is only responsible for CRUD operation, and given the support of OIDC authentication in node.js, I am looking at the alternatives including node.js backend.
+
+**[03-August-2021]:** Next step is about integrating the OIDC authentication.
+
+**[30-July-2021]:** I successfully integrated _**YASQE**_ editor in place of simple query editor. The current _**YASQE**_ editor allows users to have multiple tabs and execute multiple SPARQL queries on different endpoints. Using this editor, users can also set the response type and can filter the results as they want. As the editor is official SPARQL editor, it also shows the error messages if queries are incorrectly written. Below image shows the _**YASQE**_ editor on the pop up window for adding the block on the dashboard.
+
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/yasqe.png)
+
+**[27-July-2021]:** I added the indicators that shows the loading of dashboards or any operations that take time to complete load. Below screenshot shows the loading indicators for loading one of the saved dashboards. The loading operation here is the set of SPARQL queries that are executed and results are fetched in order to visualize.
+
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/loading.png)
+
+**[22-July-2021]:** These days, I was working on understanding about implementation of the _**YASQE**_ for querying the SPARQL endpoint. The current simple query editor was to be replaced by the _**YASQE**_ and hence reading its documentation and collecting information for the implementation.
+
 **[20-July-2021]:** I had a meeting with my mentors to show my current progress regarding visualization retrievals. After the meeting, there were several points for improvements like layout of the block (editor), displaying error messages, caching, and also including the SPARQL query editor _**YASQE**_
 
 **[15-July-2021]:** The next step after saving the blocks was to retrieve them from the database and load them on the dashboard. This includes loading the dashboard when the new block is added to reflect the new change immediately without manually refreshing the page. Below images show the dashboard load and the blocks that are saved along with the visualization type.
