@@ -20,7 +20,7 @@
 
 **[30-July-2021]:** I successfully integrated _**YASQE**_ editor in place of simple query editor. The current _**YASQE**_ editor allows users to have multiple tabs and execute multiple SPARQL queries on different endpoints. Using this editor, users can also set the response type and can filter the results as they want. As the editor is official SPARQL editor, it also shows the error messages if queries are incorrectly written. Below image shows the _**YASQE**_ editor on the pop up window for adding the block on the dashboard.
 
-![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/yasqe.png)
+![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/yasqe-editor.png)
 
 **[27-July-2021]:** I added the indicators that shows the loading of dashboards or any operations that take time to complete load. Below screenshot shows the loading indicators for loading one of the saved dashboards. The loading operation here is the set of SPARQL queries that are executed and results are fetched in order to visualize.
 
