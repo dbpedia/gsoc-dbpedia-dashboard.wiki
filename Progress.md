@@ -6,6 +6,10 @@
 
 # Project Progress
 
+**[16-August-2021]:** These days, I am working on finishing up the goals of the project including securing routes, user authentication, deployment and tests.
+
+**[13-August-2021]:** I finally implemented the basic authentication for user login using the keycloak frontend client. The next step is about introducing authentication to the APIs to secure the routes.
+
 **[10-August-2021]:** These days, I am working on deploying the application in the form of docker containers. Hence, I have created respective Dockerfile(s) and with the help of docker-compose, I am spinning up the docker containers for backend and frontend operations. Below image shows these containers running in parallel.
 
 ![](https://raw.githubusercontent.com/dbpedia/gsoc-dbpedia-dashboard/develop/wiki/docker.png)
